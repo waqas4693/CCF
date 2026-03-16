@@ -1,0 +1,109 @@
+### Example API Requests for CCF APIs
+### You can use these with REST Client extension in VS Code or any HTTP client
+
+### Health Check
+GET http://localhost:3000/health
+
+### Get API Documentation
+GET http://localhost:3000/
+
+### AWS Compute Example
+POST http://localhost:3000/api/aws/compute
+Content-Type: application/json
+
+{
+  "region": "us-east-1",
+  "cpuUtilizationAverage": 50,
+  "vCpuHours": 100
+}
+
+### AWS Storage Example (S3)
+POST http://localhost:3000/api/aws/storage
+Content-Type: application/json
+
+{
+  "region": "us-east-1",
+  "terabyteHours": 1000,
+  "storageType": "SSD",
+  "serviceType": "S3"
+}
+
+### AWS Memory Example
+POST http://localhost:3000/api/aws/memory
+Content-Type: application/json
+
+{
+  "region": "us-east-1",
+  "gigabyteHours": 1000
+}
+
+### AWS Networking Example
+POST http://localhost:3000/api/aws/networking
+Content-Type: application/json
+
+{
+  "region": "us-east-1",
+  "gigabytes": 1000
+}
+
+### Azure Compute Example
+POST http://localhost:3000/api/azure/compute
+Content-Type: application/json
+
+{
+  "region": "eastus",
+  "cpuUtilizationAverage": 50,
+  "vCpuHours": 100
+}
+
+### Azure Storage Example
+POST http://localhost:3000/api/azure/storage
+Content-Type: application/json
+
+{
+  "region": "eastus",
+  "terabyteHours": 1000,
+  "storageType": "SSD",
+  "serviceType": "STORAGE_LRS"
+}
+
+### GCP Compute Example
+POST http://localhost:3000/api/gcp/compute
+Content-Type: application/json
+
+{
+  "region": "us-central1",
+  "cpuUtilizationAverage": 50,
+  "vCpuHours": 100
+}
+
+### GCP Storage Example
+POST http://localhost:3000/api/gcp/storage
+Content-Type: application/json
+
+{
+  "region": "us-central1",
+  "terabyteHours": 1000,
+  "storageType": "SSD",
+  "serviceType": "CLOUD_STORAGE_SINGLE_REGION"
+}
+
+### Alibaba Compute Example
+POST http://localhost:3000/api/alibaba/compute
+Content-Type: application/json
+
+{
+  "region": "cn-hangzhou",
+  "cpuUtilizationAverage": 50,
+  "vCpuHours": 100
+}
+
+### Alibaba Storage Example
+POST http://localhost:3000/api/alibaba/storage
+Content-Type: application/json
+
+{
+  "region": "cn-hangzhou",
+  "terabyteHours": 1000,
+  "storageType": "SSD"
+}
